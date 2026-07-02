@@ -66,6 +66,8 @@ class ProductController extends Controller
         'price' => $request->price,
     ]);
 
+    dd($product);
+
     return response()->json([
         'status' => true,
         'product' => $product
