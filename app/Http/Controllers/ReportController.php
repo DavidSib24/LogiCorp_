@@ -47,7 +47,7 @@ class ReportController extends Controller
         $pdf->setPaper('a5', 'portrait');
 
 
-            return $pdf->download('monthly-report.pdf');
+            return $pdf->download('monthly-report-serv.pdf');
         
 
     }

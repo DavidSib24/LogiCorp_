@@ -149,7 +149,7 @@
         </div>
         
         <div class="d-flex gap-2 w-100 w-sm-auto">
-            <a href="{{ route('report.pdf') }}" class="btn btn-pdf d-inline-flex align-items-center px-3 py-2">
+            <a href="{{ route('report.ruta.pdf') }}" class="btn btn-pdf d-inline-flex align-items-center px-3 py-2">
                 <i class="bi bi-file-earmark-pdf me-2"></i> Monthly PDF
             </a>
             <button class="btn btn-action-main d-inline-flex align-items-center px-3 py-2" id="btnCreate">
