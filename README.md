@@ -20,13 +20,17 @@ Sistema web desarrollado en Laravel para la gestión de inventario de productos 
 ### 1. Clonar el repositorio
 ```bash
 git clone https://github.com/DavidSib24/LogiCorp_.git
+
 2. Entrar al proyecto
 cd LogiCorp_
+
 3. Instalar dependencias de PHP
 composer install
+
 4. Instalar dependencias de frontend (opcional)
 npm install
 npm run dev
+
 5. Configurar archivo .env
 
 Copiar el archivo de ejemplo:
@@ -38,8 +42,10 @@ Configurar base de datos:
 DB_DATABASE=inventory-system
 DB_USERNAME=root
 DB_PASSWORD=
+
 6. Generar clave de aplicación
 php artisan key:generate
+
 7. Ejecutar migraciones y seeders
 php artisan migrate --seed
 
